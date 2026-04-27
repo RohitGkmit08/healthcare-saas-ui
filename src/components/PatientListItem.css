@@ -1,0 +1,29 @@
+.patient-row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.85rem;
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 0.7fr 0.7fr 1fr;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.92rem;
+}
+
+.risk-tag.low {
+  color: var(--ok);
+}
+
+.risk-tag.medium {
+  color: #9b6c26;
+}
+
+.risk-tag.high {
+  color: var(--danger);
+}
+
+@media (max-width: 860px) {
+  .patient-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,19 @@
+.view-toggle {
+  display: inline-flex;
+  gap: 0.5rem;
+}
+
+.view-toggle button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.view-toggle button.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
